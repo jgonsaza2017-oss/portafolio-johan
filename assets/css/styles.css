@@ -1,0 +1,718 @@
+
+/* ==============================
+   COLORES Y TIPOGRAFÍAS
+============================== */
+
+:root {
+    --fondo: #0A0A0A;
+    --rojo: #FF1E27;
+    --rojo-claro: #FF9999;
+    --blanco: #F5F5F5;
+    --gris: #BFBFBF;
+    --tarjeta: #151515;
+    --borde: #383838;
+}
+
+/* Estilos generales */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--fondo);
+    color: var(--blanco);
+    font-family: "Inter", sans-serif;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+section {
+    scroll-margin-top: 95px;
+}
+
+.descripcion {
+    color: var(--gris);
+    font-size: 1rem;
+}
+
+.texto-rojo {
+    color: var(--rojo);
+}
+
+.subtitulo {
+    font-size: 1.8rem;
+}
+
+/* Accesibilidad */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--blanco);
+    outline-offset: 5px;
+}
+
+.salto-contenido {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    padding: 12px;
+    background-color: var(--blanco);
+    color: var(--fondo);
+    z-index: 2000;
+}
+
+.salto-contenido:focus {
+    top: 10px;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+header {
+    background-color: #0A0A0A;
+    border-bottom: 1px solid var(--borde);
+}
+
+.navbar {
+    padding: 16px 0;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--blanco);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--rojo);
+}
+
+.logo:hover {
+    color: var(--blanco);
+}
+
+.navbar-nav {
+    gap: 15px;
+}
+
+.navbar .nav-link {
+    color: var(--gris);
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--rojo-claro);
+}
+
+/* ==============================
+   BOTONES
+============================== */
+
+.boton-principal {
+    background-color: #A3121A;
+    color: #FFFFFF;
+    border: 1px solid var(--rojo);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.boton-principal:hover {
+    background-color: #850D14;
+    color: #FFFFFF;
+    border-color: var(--rojo);
+}
+
+.boton-secundario {
+    color: var(--blanco);
+    background-color: transparent;
+    border: 1px solid var(--rojo);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.boton-secundario:hover {
+    color: var(--blanco);
+    background-color: #321416;
+    border-color: var(--rojo);
+}
+
+.btn i {
+    margin-right: 5px;
+}
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    padding: 90px 0 70px;
+
+    background-image:
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(255, 30, 39, 0.10),
+            transparent 40%
+        ),
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: auto, 60px 60px, 60px 60px;
+}
+
+.etiqueta {
+    color: var(--rojo-claro);
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.punto-rojo {
+    width: 9px;
+    height: 9px;
+    display: inline-block;
+    background-color: var(--rojo);
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.nombre {
+    font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    overflow-wrap: break-word;
+}
+
+.nombre span {
+    color: var(--rojo);
+}
+
+.cargo {
+    font-size: 1.4rem;
+    margin-top: 22px;
+}
+
+.estado {
+    color: var(--rojo-claro);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.estado-completado {
+    color: #91E5A8;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Etiquetas de tecnologías */
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tecnologias span {
+    background-color: #1B1B1B;
+    color: var(--blanco);
+    border: 1px solid #444444;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.82rem;
+}
+
+.tecnologias i {
+    margin-right: 4px;
+    color: var(--rojo-claro);
+}
+
+/* ==============================
+   COMPUTADOR
+============================== */
+
+.vitrina-proyectos {
+    width: 100%;
+}
+
+.computador {
+    width: 100%;
+    margin: auto;
+    filter: drop-shadow(
+        0 10px 20px rgba(255, 30, 39, 0.18)
+    );
+}
+
+.marco-pantalla {
+    position: relative;
+    background-color: #1A1A1A;
+    border: 2px solid #777777;
+    border-radius: 15px 15px 5px 5px;
+    width: 92%;
+    margin: auto;
+    padding: 23px 12px 12px;
+}
+
+.camara {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #777777;
+    border-radius: 50%;
+}
+
+.carousel {
+    background-color: #050505;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    background-color: #050505;
+}
+
+/* Flechas */
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 12%;
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.9);
+    background-size: 55%;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+}
+
+/* Base del portátil */
+
+.base-computador {
+    width: 100%;
+    height: 18px;
+
+    background: linear-gradient(
+        to bottom,
+        #C3C3C3,
+        #777777,
+        #333333
+    );
+
+    border-radius: 3px 3px 40px 40px;
+}
+
+.detalle-base {
+    width: 22%;
+    height: 6px;
+    background-color: #454545;
+    border-radius: 0 0 8px 8px;
+    margin: auto;
+}
+
+.nombre-proyecto {
+    color: var(--blanco);
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.contador {
+    color: var(--gris);
+    font-size: 0.85rem;
+}
+
+/* ==============================
+   SOBRE MÍ
+============================== */
+
+.perfil-personal {
+    padding: 35px;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid var(--rojo);
+    box-shadow: 0 0 22px rgba(255, 30, 39, 0.18);
+}
+
+.perfil-personal h3 {
+    font-size: 1.25rem;
+}
+
+/* ==============================
+   EXPERIENCIA PROFESIONAL
+============================== */
+
+.tarjeta-experiencia {
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-left: 3px solid var(--rojo);
+    border-radius: 8px;
+    padding: 22px;
+}
+
+.fecha {
+    color: var(--rojo-claro);
+    font-size: 0.8rem;
+}
+
+.tarjeta-experiencia h3 {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.cargo-laboral {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.tarjeta-experiencia .descripcion {
+    font-size: 0.9rem;
+}
+
+/* ==============================
+   SECCIONES
+============================== */
+
+.seccion {
+    padding: 75px 0;
+    border-top: 1px solid var(--borde);
+}
+
+.titulo-seccion {
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    margin-top: 12px;
+    margin-bottom: 20px;
+}
+
+.titulo-seccion::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 4px;
+    margin-right: 12px;
+    vertical-align: middle;
+    background-color: var(--rojo);
+}
+
+/* ==============================
+   FORMACIÓN
+============================== */
+
+.tarjeta {
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.tarjeta h3 {
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+.tarjeta p {
+    color: var(--gris);
+}
+
+.icono-seccion {
+    color: var(--rojo-claro);
+    font-size: 2rem;
+}
+
+.tarjeta-actual {
+    border-color: var(--rojo);
+}
+
+.lista-formacion {
+    color: var(--gris);
+    padding-left: 20px;
+}
+
+.lista-formacion li {
+    margin-bottom: 10px;
+}
+
+.lista-formacion li::marker {
+    color: var(--rojo);
+}
+
+/* ==============================
+   PROYECTOS
+============================== */
+
+.tarjeta-proyecto {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-5px);
+    border-color: var(--rojo);
+}
+
+.imagen-proyecto {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #080808;
+    border-bottom: 1px solid var(--borde);
+}
+
+.contenido-proyecto {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 22px;
+}
+
+.categoria {
+    color: var(--rojo-claro);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.contenido-proyecto h3 {
+    margin-top: 10px;
+    font-size: 1.4rem;
+}
+
+.contenido-proyecto p {
+    color: var(--gris);
+    font-size: 0.92rem;
+    margin-bottom: 22px;
+}
+
+.contenido-proyecto .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* ==============================
+   CONTACTO
+============================== */
+
+.contacto {
+    background-color: #101010;
+}
+
+.contacto .titulo-seccion::before {
+    display: none;
+}
+
+.tarjeta-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 10px;
+    padding: 25px 15px;
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    color: var(--blanco);
+    transition: border-color 0.3s;
+}
+
+.tarjeta-contacto:hover {
+    color: var(--blanco);
+    border-color: var(--rojo);
+}
+
+.tarjeta-contacto i {
+    color: var(--rojo-claro);
+    font-size: 2rem;
+}
+
+.tarjeta-contacto span {
+    color: var(--gris);
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    padding: 30px 0;
+    background-color: var(--fondo);
+    border-top: 1px solid var(--borde);
+    color: var(--gris);
+    font-size: 0.85rem;
+}
+
+.logo-footer {
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--blanco);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.logo-footer span {
+    color: var(--rojo);
+}
+
+.redes-footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.redes-footer a {
+    color: var(--gris);
+    font-size: 1.3rem;
+}
+
+.redes-footer a:hover {
+    color: var(--rojo-claro);
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .nombre {
+        font-size: 3rem;
+    }
+
+    .navbar-nav {
+        padding: 20px 0;
+        gap: 10px;
+    }
+
+    .computador {
+        max-width: 600px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .nombre {
+        font-size: 2.5rem;
+        letter-spacing: -1px;
+    }
+
+    .cargo {
+        font-size: 1.15rem;
+    }
+
+    .perfil-personal {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .foto-perfil {
+        width: 155px;
+        height: 155px;
+    }
+
+    .perfil-personal .tecnologias {
+        justify-content: center;
+    }
+
+    .seccion {
+        padding: 45px 0;
+    }
+
+    .marco-pantalla {
+        padding: 18px 8px 8px;
+    }
+
+    .base-computador {
+        height: 12px;
+    }
+
+    .tarjeta {
+        padding: 20px;
+    }
+
+    .titulo-seccion {
+        font-size: 1.8rem;
+    }
+
+}
+
+/* Reducir animaciones por accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
