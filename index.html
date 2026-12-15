@@ -1,1237 +1,175 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Portafolio de Johan Alexis González Sánchez, desarrollador Full Stack en formación.">
-
-    <title>Johan González | Portafolio</title>
-
-    <!-- Fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- CSS propio -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johan González | Frontend &amp; Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-
 <body>
-
-    <!-- Accesibilidad -->
-    <a href="#contenido" class="salto-contenido">
-        Ir al contenido principal
-    </a>
-
-    <!-- Navbar -->
-    <header class="sticky-top">
-
-        <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
-
-            <div class="container">
-
-                <a class="navbar-brand logo" href="#sobre-mi">
-                    JOHAN<span> /_</span>
-                </a>
-
-                <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#menuPrincipal"
-                    aria-controls="menuPrincipal"
-                    aria-expanded="false"
-                    aria-label="Menú de navegación">
-
-                    <span class="navbar-toggler-icon"></span>
-
-                </button>
-
-                <div class="collapse navbar-collapse" id="menuPrincipal">
-
-                    <ul class="navbar-nav ms-auto align-items-lg-center">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#sobre-mi">Sobre mí</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#formacion">Formación</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#proyectos">Proyectos</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contacto">Contacto</a>
-                        </li>
-
-                        <li class="nav-item ms-lg-3">
-
-                            <a href="assets/docs/cv-johan-gonzalez.pdf"
-                                class="btn boton-secundario"
-                                download>
-
-                                <i class="bi bi-download" aria-hidden="true"></i>
-                                Descargar CV
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </nav>
-
-    </header>
-
-    <main id="contenido">
-
-        <!-- 01. Sobre mí -->
-
-        <section id="sobre-mi" class="hero">
-
-            <div class="container">
-
-                <div class="row align-items-center g-5">
-
-                    <!-- Presentación -->
-
-                    <div class="col-lg-6">
-
-                        <span class="etiqueta">
-                            <span class="punto-rojo"></span>
-                            Generation Colombia · Cohorte 15
-                        </span>
-
-                        <h1 class="nombre mt-4">
-
-                            Hola, soy<br>
-                            Johan Alexis<br>
-                            <span>González Sánchez.</span>
-
-                        </h1>
-
-                        <h2 class="cargo">
-                            Frontend &amp; Full Stack Developer
-                        </h2>
-
-                        <p class="estado">
-                            Desarrollador en formación
-                        </p>
-
-                        <p class="descripcion">
-
-                            Combino mi experiencia en auditoría,
-                            administración y análisis de datos con
-                            el desarrollo de soluciones digitales
-                            para necesidades reales de las industrias.
-
-                        </p>
-
-                        <div class="d-flex flex-wrap gap-3 mt-4">
-
-                            <a href="#contacto" class="btn boton-principal">
-
-                                <i class="bi bi-envelope" aria-hidden="true"></i>
-                                Hablemos
-
-                            </a>
-
-                            <a href="https://github.com/jgonsaza2017-oss"
-                                class="btn boton-secundario"
-                                target="_blank"
-                                rel="noopener noreferrer">
-
-                                <i class="bi bi-github" aria-hidden="true"></i>
-                                Mi GitHub
-
-                            </a>
-
-                        </div>
-
-                        <div class="tecnologias mt-4">
-
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>Git</span>
-                            <span>GitHub</span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Computador y pasarela -->
-
-                    <div class="col-lg-6">
-
-                        <div class="vitrina-proyectos">
-
-                            <p class="etiqueta text-center mb-3">
-                                Proyectos destacados
-                            </p>
-
-                            <div class="computador">
-
-                                <div class="marco-pantalla">
-
-                                    <div class="camara"></div>
-
-                                    <div id="carruselProyectos"
-                                        class="carousel slide carousel-fade"
-                                        aria-label="Pasarela de proyectos">
-
-                                        <div class="carousel-inner">
-
-                                            <div class="carousel-item active">
-
-                                                <img
-                                                    src="assets/img/proyectos/hte-auditpro.png"
-                                                    class="d-block w-100"
-                                                    alt="Pantalla de inicio de HTE AuditPro">
-
-                                            </div>
-
-                                            <div class="carousel-item">
-
-                                                <img
-                                                    src="assets/img/proyectos/planificador-empresa.png"
-                                                    class="d-block w-100"
-                                                    alt="Planificador de Tareas en modo empresarial">
-
-                                            </div>
-
-                                            <div class="carousel-item">
-
-                                                <img
-                                                    src="assets/img/proyectos/planificador-personal.png"
-                                                    class="d-block w-100"
-                                                    alt="Planificador de Tareas en modo personal">
-
-                                            </div>
-
-                                            <div class="carousel-item">
-
-                                                <img
-                                                    src="assets/img/proyectos/boronvino.png"
-                                                    class="d-block w-100"
-                                                    alt="Identidad visual de BoronVino">
-
-                                            </div>
-
-                                            <div class="carousel-item">
-
-                                                <img
-                                                    src="assets/img/proyectos/colombia-viajera.png"
-                                                    class="d-block w-100"
-                                                    alt="Página de inicio de Colombia Viajera">
-
-                                            </div>
-
-                                            <div class="carousel-item">
-
-                                                <img
-                                                    src="assets/img/proyectos/cho-burguer.png"
-                                                    class="d-block w-100"
-                                                    alt="Portada gastronómica de CHO!BURGUER">
-
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Anterior -->
-
-                                        <button
-                                            class="carousel-control-prev"
-                                            type="button"
-                                            data-bs-target="#carruselProyectos"
-                                            data-bs-slide="prev">
-
-                                            <span
-                                                class="carousel-control-prev-icon"
-                                                aria-hidden="true">
-                                            </span>
-
-                                            <span class="visually-hidden">
-                                                Anterior
-                                            </span>
-
-                                        </button>
-
-                                        <!-- Siguiente -->
-
-                                        <button
-                                            class="carousel-control-next"
-                                            type="button"
-                                            data-bs-target="#carruselProyectos"
-                                            data-bs-slide="next">
-
-                                            <span
-                                                class="carousel-control-next-icon"
-                                                aria-hidden="true">
-                                            </span>
-
-                                            <span class="visually-hidden">
-                                                Siguiente
-                                            </span>
-
-                                        </button>
-
-                                    </div>
-
-                                </div>
-
-                                <div class="base-computador">
-                                    <div class="detalle-base"></div>
-                                </div>
-
-                            </div>
-
-                            <!-- Información del carrusel -->
-
-                            <div class="text-center mt-4">
-
-                                <p id="nombreProyecto"
-                                    class="nombre-proyecto"
-                                    aria-live="polite">
-
-                                    HTE AuditPro
-
-                                </p>
-
-                                <p id="contadorProyecto" class="contador">
-                                    1 / 6
-                                </p>
-
-                                <div class="d-flex flex-wrap justify-content-center gap-2">
-
-                                    <button id="controlCarrusel"
-                                        class="btn boton-secundario btn-sm"
-                                        type="button">
-
-                                        Reproducir pasarela
-
-                                    </button>
-
-                                    <a id="enlaceProyecto"
-                                        href="https://jgonsaza2017-oss.github.io/comite-htc/"
-                                        class="btn boton-secundario btn-sm"
-                                        target="_blank"
-                                        rel="noopener noreferrer">
-
-                                        Ver proyecto
-                                        <i class="bi bi-arrow-up-right"
-                                            aria-hidden="true"></i>
-
-                                    </a>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Perfil personal -->
-
-                <div class="perfil-personal mt-5">
-
-                    <div class="row align-items-center g-4">
-
-                        <div class="col-md-4 text-center">
-
-                            <img src="assets/img/johan-perfil.jpeg"
-                                class="foto-perfil"
-                                alt="Fotografía de Johan Alexis González Sánchez"
-                                loading="lazy">
-
-                            <h3 class="mt-3">Johan González</h3>
-
-                            <p class="descripcion">
-
-                                <i class="bi bi-geo-alt"
-                                    aria-hidden="true"></i>
-
-                                Bogotá, Colombia
-
-                            </p>
-
-                        </div>
-
-                        <div class="col-md-8">
-
-                            <span class="etiqueta">01 / Perfil profesional</span>
-
-                            <h2 class="titulo-seccion">
-                                Sobre mí
-                            </h2>
-
-                            <p class="descripcion">
-
-                                Soy tecnólogo en Gestión Administrativa,
-                                estudiante de séptimo semestre de
-                                Administración de Empresas y desarrollador
-                                Full Stack en formación en Generation Colombia.
-
-                            </p>
-
-                            <p class="descripcion">
-
-                                Mi experiencia en auditoría, control interno
-                                y análisis de datos me ha permitido identificar
-                                oportunidades de mejora en los procesos
-                                empresariales.
-
-                            </p>
-
-                            <p class="descripcion">
-
-                                Actualmente complemento mi trayectoria
-                                profesional con el desarrollo de software,
-                                buscando construir aplicaciones funcionales,
-                                organizadas y fáciles de utilizar.
-
-                            </p>
-
-                            <div class="tecnologias">
-
-                                <span>Pensamiento analítico</span>
-                                <span>Resolución de problemas</span>
-                                <span>Trabajo en equipo</span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Experiencia laboral -->
-
-                <div class="experiencia mt-5">
-
-                    <h2 class="titulo-seccion">
-                        Mi trayectoria profesional
-                    </h2>
-
-                    <div class="row g-3 mt-3">
-
-                        <div class="col-md-6">
-
-                            <article class="tarjeta-experiencia h-100">
-
-                                <span class="fecha">
-                                    Enero 2026 - Actualidad
-                                </span>
-
-                                <h3>Mineral S.A.S.</h3>
-
-                                <p class="cargo-laboral">
-                                    Auxiliar Contable Freelance
-                                </p>
-
-                                <p class="descripcion mb-0">
-                                    Registros contables, facturación
-                                    electrónica y conciliaciones bancarias.
-                                </p>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-6">
-
-                            <article class="tarjeta-experiencia h-100">
-
-                                <span class="fecha">
-                                    Abril 2026 - Julio 2026
-                                </span>
-
-                                <h3>Registraduría Nacional</h3>
-
-                                <p class="cargo-laboral">
-                                    Auxiliar Administrativo
-                                </p>
-
-                                <p class="descripcion mb-0">
-                                    Validación, digitalización y verificación
-                                    de información documental.
-                                </p>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-6">
-
-                            <article class="tarjeta-experiencia h-100">
-
-                                <span class="fecha">
-                                    Agosto 2025 - Diciembre 2025
-                                </span>
-
-                                <h3>Clínicos IPS</h3>
-
-                                <p class="cargo-laboral">
-                                    Auditor de Inventarios
-                                </p>
-
-                                <p class="descripcion mb-0">
-                                    Auditoría de inventarios, activos,
-                                    conciliación de datos y control interno.
-                                </p>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-6">
-
-                            <article class="tarjeta-experiencia h-100">
-
-                                <span class="fecha">
-                                    Enero 2025 - Agosto 2025
-                                </span>
-
-                                <h3>Tecnifil</h3>
-
-                                <p class="cargo-laboral">
-                                    Auditor de Inventarios
-                                </p>
-
-                                <p class="descripcion mb-0">
-                                    Inspección de existencias y validación
-                                    de información administrativa.
-                                </p>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-6">
-
-                            <article class="tarjeta-experiencia h-100">
-
-                                <span class="fecha">
-                                    Septiembre 2021 - Agosto 2023
-                                </span>
-
-                                <h3>LTE Colombia</h3>
-
-                                <p class="cargo-laboral">
-                                    Auditor de Control Interno
-                                </p>
-
-                                <p class="descripcion mb-0">
-                                    Evaluación de procesos operativos,
-                                    seguimiento de indicadores y mejora continua.
-                                </p>
-
-                            </article>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- 02. Formación -->
-
-        <section id="formacion" class="seccion">
-
-            <div class="container">
-
-                <span class="etiqueta">02 / Aprendizaje</span>
-
-                <h2 class="titulo-seccion">
-                    Formación académica
-                </h2>
-
-                <div class="row g-4 mt-3">
-
-                    <!-- Generation -->
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta h-100">
-
-                            <i class="bi bi-code-slash icono-seccion"
-                                aria-hidden="true"></i>
-
-                            <h3>Generation Colombia</h3>
-
-                            <p>Junior Full Stack Java Developer</p>
-
-                            <span class="estado">Cohorte 15 · En curso</span>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Área Andina -->
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta h-100">
-
-                            <i class="bi bi-mortarboard icono-seccion"
-                                aria-hidden="true"></i>
-
-                            <h3>Fundación Universitaria del Área Andina</h3>
-
-                            <p>Administración de Empresas</p>
-
-                            <span class="estado">
-                                Séptimo semestre · En curso
-                            </span>
-
-                        </article>
-
-                    </div>
-
-                    <!-- SENA -->
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta h-100">
-
-                            <i class="bi bi-award icono-seccion"
-                                aria-hidden="true"></i>
-
-                            <h3>SENA</h3>
-
-                            <p>Tecnólogo en Gestión Administrativa</p>
-
-                            <span class="estado-completado">
-                                Finalizado · Junio 2023
-                            </span>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-                <!-- Ruta de aprendizaje -->
-
-                <h2 class="subtitulo mt-5">
-                    Mi ruta de aprendizaje
-                </h2>
-
-                <p class="descripcion">
-                    Generation Colombia · Cohorte 15
-                </p>
-
-                <div class="row g-4 mt-2">
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta h-100">
-
-                            <h3>Módulos completados</h3>
-
-                            <span class="estado-completado">
-                                4 módulos
-                            </span>
-
-                            <ul class="lista-formacion mt-3">
-
-                                <li>Nube Cloud Computing</li>
-                                <li>Lógica de programación</li>
-                                <li>JavaScript: fundamentos</li>
-                                <li>Git y GitHub</li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta tarjeta-actual h-100">
-
-                            <h3>Módulo en curso</h3>
-
-                            <span class="estado">
-                                JavaScript para la web
-                            </span>
-
-                            <ul class="lista-formacion mt-3">
-
-                                <li>HTML y CSS</li>
-                                <li>Manipulación del DOM</li>
-                                <li>Eventos y alertas</li>
-                                <li>Bootstrap</li>
-                                <li>LocalStorage</li>
-                                <li>Testing</li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-lg-4">
-
-                        <article class="tarjeta h-100">
-
-                            <h3>Próximos módulos</h3>
-
-                            <span class="descripcion">
-                                Aprendizajes pendientes
-                            </span>
-
-                            <ul class="lista-formacion mt-3">
-
-                                <li>Scrum</li>
-                                <li>Java básico</li>
-                                <li>POO con Java</li>
-                                <li>SQL y modelado de datos</li>
-                                <li>Java y Spring Boot</li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-                <!-- Competencias -->
-
-                <div class="row g-4 mt-4">
-
-                    <div class="col-lg-6">
-
-                        <article class="tarjeta h-100">
-
-                            <h3>Desarrollo web</h3>
-
-                            <p class="descripcion">
-                                Tecnologías trabajadas durante mi formación.
-                            </p>
-
-                            <div class="tecnologias">
-
-                                <span><i class="bi bi-filetype-html"
-                                    aria-hidden="true"></i> HTML</span>
-
-                                <span><i class="bi bi-filetype-css"
-                                    aria-hidden="true"></i> CSS</span>
-
-                                <span><i class="bi bi-filetype-js"
-                                    aria-hidden="true"></i> JavaScript</span>
-
-                                <span><i class="bi bi-bootstrap"
-                                    aria-hidden="true"></i> Bootstrap</span>
-
-                                <span><i class="bi bi-git"
-                                    aria-hidden="true"></i> Git</span>
-
-                                <span><i class="bi bi-github"
-                                    aria-hidden="true"></i> GitHub</span>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-lg-6">
-
-                        <article class="tarjeta h-100">
-
-                            <h3>Análisis y gestión</h3>
-
-                            <p class="descripcion">
-                                Competencias de mi trayectoria profesional.
-                            </p>
-
-                            <div class="tecnologias">
-
-                                <span>Excel</span>
-                                <span>Power BI</span>
-                                <span>Auditoría</span>
-                                <span>Control interno</span>
-                                <span>Análisis de datos</span>
-                                <span>Gestión administrativa</span>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-                <!-- Idiomas -->
-
-                <div class="tarjeta mt-4">
-
-                    <h3>Idiomas</h3>
-
-                    <div class="d-flex flex-wrap gap-4 mt-3">
-
-                        <span>
-                            <strong>Español:</strong> Nativo
-                        </span>
-
-                        <span>
-                            <strong>Inglés:</strong> B2
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- 03. Proyectos -->
-
-        <section id="proyectos" class="seccion">
-
-            <div class="container">
-
-                <span class="etiqueta">03 / Desarrollo</span>
-
-                <h2 class="titulo-seccion">
-                    Mis proyectos
-                </h2>
-
-                <p class="descripcion">
-
-                    Trabajos personales y colaborativos orientados a
-                    necesidades reales y ejercicios de aprendizaje.
-
-                </p>
-
-                <div class="row g-4 mt-3">
-
-                    <!-- HTE AuditPro -->
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <article class="tarjeta-proyecto h-100">
-
-                            <img src="assets/img/proyectos/hte-auditpro.png"
-                                class="imagen-proyecto"
-                                alt="Interfaz de HTE AuditPro"
-                                loading="lazy">
-
-                            <div class="contenido-proyecto">
-
-                                <span class="categoria">
-                                    Gestión empresarial
-                                </span>
-
-                                <h3>HTE AuditPro</h3>
-
-                                <p>
-
-                                    Sistema orientado a la ejecución
-                                    de auditorías, seguimiento de procesos
-                                    y gestión de decisiones.
-
-                                </p>
-
-                                <a href="https://jgonsaza2017-oss.github.io/comite-htc/"
-                                    class="btn boton-secundario"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    Ver proyecto
-                                    <i class="bi bi-arrow-up-right"
-                                        aria-hidden="true"></i>
-
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Planificador -->
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <article class="tarjeta-proyecto h-100">
-
-                            <img src="assets/img/proyectos/planificador-empresa.png"
-                                class="imagen-proyecto"
-                                alt="Dashboard del Planificador de Tareas"
-                                loading="lazy">
-
-                            <div class="contenido-proyecto">
-
-                                <span class="categoria">
-                                    Productividad
-                                </span>
-
-                                <h3>Planificador de Tareas</h3>
-
-                                <p>
-
-                                    Aplicación para organizar actividades
-                                    personales y empresariales, visualizar
-                                    el cumplimiento y controlar vencimientos.
-
-                                </p>
-
-                                <a href="https://jgonsaza2017-oss.github.io/planificador-tareas/"
-                                    class="btn boton-secundario"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    Ver proyecto
-                                    <i class="bi bi-arrow-up-right"
-                                        aria-hidden="true"></i>
-
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                    <!-- BoronVino -->
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <article class="tarjeta-proyecto h-100">
-
-                            <img src="assets/img/proyectos/boronvino.png"
-                                class="imagen-proyecto"
-                                alt="Portada de BoronVino"
-                                loading="lazy">
-
-                            <div class="contenido-proyecto">
-
-                                <span class="categoria">
-                                    Sitio comercial
-                                </span>
-
-                                <h3>BoronVino</h3>
-
-                                <p>
-
-                                    Sitio web con una identidad visual
-                                    inspirada en los viñedos y sabores
-                                    del Valle.
-
-                                </p>
-
-                                <a href="https://boronvino.netlify.app/"
-                                    class="btn boton-secundario"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    Ver proyecto
-                                    <i class="bi bi-arrow-up-right"
-                                        aria-hidden="true"></i>
-
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Colombia Viajera -->
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <article class="tarjeta-proyecto h-100">
-
-                            <img src="assets/img/proyectos/colombia-viajera.png"
-                                class="imagen-proyecto"
-                                alt="Página turística Colombia Viajera"
-                                loading="lazy">
-
-                            <div class="contenido-proyecto">
-
-                                <span class="categoria">
-                                    Proyecto colaborativo
-                                </span>
-
-                                <h3>Colombia Viajera</h3>
-
-                                <p>
-
-                                    Página turística para explorar destinos,
-                                    cultura y paisajes representativos
-                                    de Colombia.
-
-                                </p>
-
-                                <a href="https://angiefuentes2909.github.io/BlogDeAgenciaDeViajes/"
-                                    class="btn boton-secundario"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    Ver proyecto
-                                    <i class="bi bi-arrow-up-right"
-                                        aria-hidden="true"></i>
-
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                    <!-- CHO!BURGUER -->
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <article class="tarjeta-proyecto h-100">
-
-                            <img src="assets/img/proyectos/cho-burguer.png"
-                                class="imagen-proyecto"
-                                alt="Portada de CHO!BURGUER"
-                                loading="lazy">
-
-                            <div class="contenido-proyecto">
-
-                                <span class="categoria">
-                                    Hackathon colaborativo
-                                </span>
-
-                                <h3>CHO!BURGUER</h3>
-
-                                <p>
-
-                                    Propuesta de landing page orientada
-                                    al sector gastronómico, desarrollada
-                                    como ejercicio colaborativo.
-
-                                </p>
-
-                                <a href="https://github.com/SantiagoLopez630/hackathon-1-landingpage"
-                                    class="btn boton-secundario"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    <i class="bi bi-github"
-                                        aria-hidden="true"></i>
-
-                                    Ver repositorio
-
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- 04. Contacto -->
-
-        <section id="contacto" class="seccion contacto">
-
-            <div class="container text-center">
-
-                <span class="etiqueta">04 / Contacto</span>
-
-                <h2 class="titulo-seccion">
-                    Hablemos<span class="texto-rojo">.</span>
-                </h2>
-
-                <p class="descripcion">
-
-                    Abierto a nuevas oportunidades de aprendizaje,
-                    desarrollo y colaboración.
-
-                </p>
-
-                <div class="row justify-content-center g-3 mt-4">
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <a href="mailto:jgonsaza2017@gmail.com"
-                            class="tarjeta-contacto">
-
-                            <i class="bi bi-envelope"
-                                aria-hidden="true"></i>
-
-                            <strong>Correo electrónico</strong>
-
-                            <span>jgonsaza2017@gmail.com</span>
-
-                        </a>
-
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <a href="https://www.linkedin.com/in/johanalexisgonzalezsanchez/"
-                            class="tarjeta-contacto"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            <i class="bi bi-linkedin"
-                                aria-hidden="true"></i>
-
-                            <strong>LinkedIn</strong>
-
-                            <span>Johan Alexis González Sánchez</span>
-
-                        </a>
-
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-
-                        <a href="https://github.com/jgonsaza2017-oss"
-                            class="tarjeta-contacto"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            <i class="bi bi-github"
-                                aria-hidden="true"></i>
-
-                            <strong>GitHub</strong>
-
-                            <span>jgonsaza2017-oss</span>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <a href="assets/docs/cv-johan-gonzalez.pdf"
-                    class="btn boton-principal mt-4"
-                    download>
-
-                    <i class="bi bi-download" aria-hidden="true"></i>
-                    Descargar hoja de vida
-
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-
-    <footer>
-
-        <div class="container">
-
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
-
-                <div>
-
-                    <a class="logo-footer" href="#sobre-mi">
-                        JOHAN<span> /_</span>
-                    </a>
-
-                    <p class="mb-0">
-
-                        © <span id="anio">2026</span>
-                        Johan Alexis González Sánchez
-
-                    </p>
-
-                </div>
-
-                <div class="redes-footer">
-
-                    <a href="https://github.com/jgonsaza2017-oss"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="GitHub">
-
-                        <i class="bi bi-github"
-                            aria-hidden="true"></i>
-
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/johanalexisgonzalezsanchez/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="LinkedIn">
-
-                        <i class="bi bi-linkedin"
-                            aria-hidden="true"></i>
-
-                    </a>
-
-                    <a href="mailto:jgonsaza2017@gmail.com"
-                        aria-label="Enviar correo">
-
-                        <i class="bi bi-envelope"
-                            aria-hidden="true"></i>
-
-                    </a>
-
-                    <a href="#sobre-mi"
-                        aria-label="Volver arriba">
-
-                        <i class="bi bi-arrow-up-circle"
-                            aria-hidden="true"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">JOHAN<span>/_</span></a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">FRONTEND &amp; FULL STACK DEVELOPER</span>
+          <h1>JOHAN GONZÁLEZ</h1>
+          <p class="lead">
+            Soluciones lógicas y claras a novedades en las industrias, como apps de seguimiento y comunicación logística.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn-outline">Hablemos</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img src="assets/img/johan%20foto%20.jpeg" alt="Retrato de Johan González" class="hero-photo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="section">
+      <div class="container">
+        <p class="section-kicker">01. FORMACIÓN</p>
+        <h2>Generation Colombia · Cohorte 15</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Módulos completados</h3>
+            <ul class="list">
+              <li><strong>1. Nube Cloud Computing:</strong> SaaS, PaaS, IaaS y economía de la nube.</li>
+              <li><strong>2. Lógica de programación:</strong> Algoritmos, pseudocódigo y PSeInt.</li>
+              <li><strong>3. JavaScript Fundamentos:</strong> Variables, arreglos, objetos, flujo, funciones, clases, herencia y módulos.</li>
+              <li><strong>4. Control de versiones Git y GitHub:</strong> Flujo local, ramas y trabajo colaborativo.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>En curso y próximos módulos</h3>
+            <ul class="list">
+              <li><strong>5. JavaScript para la web (En curso):</strong> HTML, CSS y JS en el navegador, eventos y alertas, Bootstrap, LocalStorage y Testing.</li>
+              <li><strong>Próximos módulos:</strong> Scrum, Java básico, POO con Java, Bases de datos SQL y modelado de datos, y Java y Spring Boot.</li>
+            </ul>
+          </article>
         </div>
 
-    </footer>
+        <article class="card tools-card">
+          <h3>Lenguajes y Herramientas</h3>
+          <div class="badges-grid">
+            <span class="tool-badge">HTML5</span>
+            <span class="tool-badge">CSS3</span>
+            <span class="tool-badge">JavaScript</span>
+            <span class="tool-badge">Bootstrap</span>
+            <span class="tool-badge">LocalStorage</span>
+            <span class="tool-badge">Testing</span>
+            <span class="tool-badge">Node.js</span>
+            <span class="tool-badge">Git &amp; GitHub</span>
+            <span class="tool-badge">Cloud Computing</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <!-- Bootstrap JS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <p class="section-kicker">02. MIS PROYECTOS</p>
+        <h2>Repositorios e ideas</h2>
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag">Repositorio GitHub</span>
+            <h3>Lab_ClasesJS_CH15</h3>
+            <p>Práctica de clases y herencia en JavaScript con control de versiones en Git y GitHub.</p>
+            <div class="card-link">
+              <a href="https://github.com/jgonsaza2017-oss/Lab_ClasesJS_CH15" target="_blank" rel="noopener noreferrer">Ver código →</a>
+            </div>
+          </article>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
+          <article class="card">
+            <span class="card-tag">Repositorio GitHub</span>
+            <h3>portafolio-johan</h3>
+            <p>Landing page personal desarrollada con HTML, CSS y JavaScript, gestionada con Git y GitHub.</p>
+            <div class="card-link">
+              <a href="https://github.com/jgonsaza2017-oss/portafolio-johan" target="_blank" rel="noopener noreferrer">Ver código →</a>
+            </div>
+          </article>
 
-    <!-- JavaScript propio -->
+          <article class="card">
+            <span class="card-tag">Idea · Logística y datos</span>
+            <h3>Seguimiento y Cumplimiento</h3>
+            <p>Enfocada en mostrar datos de cumplimiento y logros con lógica clara y estructurada.</p>
+          </article>
 
-    <script src="assets/js/main.js"></script>
+          <article class="card">
+            <span class="card-tag">Idea · Web y WhatsApp</span>
+            <h3>Página y App de Ropa</h3>
+            <p>Propuesta para organizar la venta de ropa que hoy se promociona por WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <p class="section-kicker">03. SOBRE MÍ</p>
+        <h2>Paso a paso, con lógica y orden</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Enfoque y aprendizaje</h3>
+            <p>
+              Avanzo al ritmo de lo que he visto sin adelantarme para no perder la idea ni confundirme. Combino análisis, detalle visual y escucha para construir soluciones estructuradas y claras.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Principios de trabajo</h3>
+            <ul class="list">
+              <li><strong>Accesibilidad y calidad:</strong> Software mantenible, escalable y con contraste WCAG AAA.</li>
+              <li><strong>Trazabilidad en Git:</strong> Cada cambio con propósito, documentación clara y flujo seguro.</li>
+              <li><strong>Compromiso:</strong> Si algo no se puede de entrada, lo investigo, lo preparo y lo cumplo.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <p class="section-kicker">04. CONÉCTATE CONMIGO</p>
+        <h2>Hablemos</h2>
+        <p class="lead">
+          Contacto directo por correo, GitHub o LinkedIn.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:jgonsaza2017@gmail.com" class="btn btn-primary">jgonsaza2017@gmail.com</a>
+          <a href="https://github.com/jgonsaza2017-oss" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Johan González · Frontend &amp; Full Stack Developer</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
-
 </html>
